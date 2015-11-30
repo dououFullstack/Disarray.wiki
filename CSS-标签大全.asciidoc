@@ -1,4 +1,4 @@
-##### 一 字体属性：(font) 
+### 一 字体属性：(font) 
 1.  大小 
  - font-size: x-large;(特大) 
  - xx-small;(极小) 一般中文用不到，只要用数值就可以，单位：PX、PD 
@@ -20,23 +20,23 @@
  - small-caps;(小型大写字母) 
  - normal;(正常) 
 
-###### 大小写 text-transform: 
+1. 大小写 text-transform: 
  - capitalize;(首字母大写) 
  - uppercase;(大写) 
  - lowercase;(小写) 
  - none;(无) 
 
-###### 修饰 text-decoration: 
+1. 修饰 text-decoration: 
  - underline;(下划线) 
  - overline;(上划线) 
  - line-through;(删除线) 
  - blink;(闪烁)  
 
-###### 常用字体：(font-family)
+1. 常用字体：(font-family)
  - "Courier New", Courier, monospace, 
  - "Times New Roman", Times, serif, Arial, Helvetica, sans-serif, Verdana  
 
-###### 背景属性：(background) 
+1. 背景属性：(background) 
   - 色彩background-color: #FFFFFF; 
   - 图片background-image: url(); 
   - 重复background-repeat: no-repeat; 
@@ -50,29 +50,28 @@
 
  - 简写方法 background:#000 url(..) repeat fixe辅助图片一律用背景处理d left top;  
 
-###### 区块属性： (Block) 
+1. 区块属性： (Block) 
  - 字间距letter-spacing: normal; 
 
-###### 数值对齐 text-align: 
+1. 数值对齐 text-align: 
  - justify;(两端对齐) 
  - left;(左对齐) 
  - right;(右对齐) 
  - center;(居中) 
 
-###### 缩进text-indent: 数值px; 
+1. 缩进text-indent: 数值px; 
 
-###### 垂直对齐vertical-align: 
+1. 垂直对齐vertical-align: 
  - baseline;(基线) 
  - sub;(下标) 
  - super;(下标) top; text-top; middle; bottom; text-bottom; 
 
-###### 词间距word-spacing: normal; 数值 
-
-###### 空格white-space: 
+1. 词间距word-spacing: normal; 数值 
+1. 空格white-space: 
  - pre;(保留) 
  - nowrap;(不换行) 
 
-###### 显示display:
+1. 显示display:
  - block;(块) 
  - inline;(内嵌) 
  - list-item;(列表项) 
@@ -80,7 +79,7 @@
  - compact;(紧凑) 
  - marker;(标记) 
 
-###### table; 
+1. table; 
  - inline-table; 
  - table-raw-group; 
  - table-header-group; 
@@ -91,14 +90,14 @@
  - table-cell; 
  - table-caption;(表格标题)  
 
-###### 方框属性：(Box) 
+1. 方框属性：(Box) 
  - width:; 
  - height:; 
  - float:; 
  - clear:both; 
  - margin:; padding:;     顺序：上右下左  
 
-###### 边框属性： (Border) border-style: 
+1. 边框属性： (Border) border-style: 
  - dotted(点线); 
  - dashed(虚线); 
  - solid(实线);  
@@ -111,7 +110,7 @@
  - border-color:#; 
  - 简写方法 border：width style color; 
 
-###### 列表属性： (List-style)  
+1. 列表属性： (List-style)  
   * 类型list-style-type:    
      - disc;(圆点) 
      - circle;(圆圈) 
@@ -131,7 +130,7 @@
      - overflow: visible; hidden; scroll; auto;  
      - clip: rect(12px,auto,12px,auto) (裁切) 
 
-##### css属性代码大全    
+1. css属性代码大全    
 
 - 一 CSS文字属性：  
  - color : #999999; /*文字颜色*/  
@@ -155,8 +154,7 @@
  - text-align:left; /*文字左对齐*/   
  - text-align:center; /*文字居中对齐*/  
  - text-align:justify; /*文字分散对齐*/  
-
-###### vertical-align属性  
+1. vertical-align属性  
  - vertical-align:top; /*垂直向上对齐*/  
  - vertical-align:bottom; /*垂直向下对齐*/  
  - vertical-align:middle; /*垂直居中对齐*/   
