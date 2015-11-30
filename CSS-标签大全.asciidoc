@@ -178,15 +178,15 @@
  - list-style-position: outside; /*凸排*/  
  - list-style-position:inside; /*缩进*/    
 3. CSS背景样式：  
-   - background-color:#F5E2EC; /*背景颜色*/   
-   - background:transparent; /*透视背景*/   
-   - background-image : url(/image/bg.gif); /*背景图片*/  
-   - background-attachment : fixed; /*浮水印固定背景*/  
-   - background-repeat : repeat; /*重复排列-网页默认*/  
-   - background-repeat : no-repeat; /*不重复排列*/  
-   - background-repeat : repeat-x; /*在x轴重复排列*/  
-   - background-repeat : repeat-y; /*在y轴重复排列*/  
-  * 指定背景位置  
+   * background-color:#F5E2EC; /*背景颜色*/   
+   * background:transparent; /*透视背景*/   
+   * background-image : url(/image/bg.gif); /*背景图片*/  
+   * background-attachment : fixed; /*浮水印固定背景*/  
+   * background-repeat : repeat; /*重复排列-网页默认*/  
+   * background-repeat : no-repeat; /*不重复排列*/  
+   * background-repeat : repeat-x; /*在x轴重复排列*/  
+   * background-repeat : repeat-y; /*在y轴重复排列*/  
+   * 指定背景位置  
      - background-position : 90% 90%; /*背景图片x与y轴的位置*/  
      - background-position : top; /*向上对齐*/  
      - background-position : buttom; /*向下对齐*/  
