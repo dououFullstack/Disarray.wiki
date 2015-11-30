@@ -1,20 +1,20 @@
 ### CSS 属性语法标记说明： 
 
 ##### 1 字体样式(Font Style)  序号 中文说明 标记语法   
-  *  字体样式 {font:font-style font-variant font-weight font-size font-family}   
-  *  字体类型 {font-family:"字体1","字体2","字体3",...}    
-  *  字体大小 {font-size:数值|inherit| medium| large| larger| x-large| xx-large| small| smaller| x-small| xx-small}    
-  *  字体风格 {font-style:inherit|italic|normal|oblique}  
-  *  字体粗细 {font-weight:100-900|bold|bolder|lighter|normal;}   
-  *  字体颜色 {color:数值;}   
-  *  阴影颜色 {text-shadow:16位色值}   
-  *  字体行高 {line-height:数值|inherit|normal;}  
-  *  字 间 距 {letter-spacing:数值|inherit|normal}  
-  *  单词间距{word-spacing:数值|inherit|normal}  
-  *  字体变形{font-variant:inherit|normal|small-cps }    
-  *  英文转换{text-transform:inherit|none|capitalize|uppercase|lowercase}  
-  *  字体变形{font-size-adjust:inherit|none}   
-  *  字体    {font-stretch:condensed|expanded|extra-condensed|extra-expanded|inherit|narrower|normal| semi-condensed|semi-expanded|ultra-condensed|ultra-expanded|wider}     
+  -  字体样式 {font:font-style font-variant font-weight font-size font-family}   
+  -  字体类型 {font-family:"字体1","字体2","字体3",...}    
+  -  字体大小 {font-size:数值|inherit| medium| large| larger| x-large| xx-large| small| smaller| x-small| xx-small}    
+  -  字体风格 {font-style:inherit|italic|normal|oblique}  
+  -  字体粗细 {font-weight:100-900|bold|bolder|lighter|normal;}   
+  -  字体颜色 {color:数值;}   
+  -  阴影颜色 {text-shadow:16位色值}   
+  -  字体行高 {line-height:数值|inherit|normal;}  
+  -  字 间 距 {letter-spacing:数值|inherit|normal}  
+  -  单词间距{word-spacing:数值|inherit|normal}  
+  -  字体变形{font-variant:inherit|normal|small-cps }    
+  -  英文转换{text-transform:inherit|none|capitalize|uppercase|lowercase}  
+  -  字体变形{font-size-adjust:inherit|none}   
+  -  字体    {font-stretch:condensed|expanded|extra-condensed|extra-expanded|inherit|narrower|normal| semi-condensed|semi-expanded|ultra-condensed|ultra-expanded|wider}     
 
 ##### 2 文本样式(Text Style)   序号 中文说明 标记语法   
  -  行 间 距 {line-height:数值|inherit|normal;}    
