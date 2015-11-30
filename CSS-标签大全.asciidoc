@@ -130,8 +130,8 @@
      - overflow: visible; hidden; scroll; auto;  
      - clip: rect(12px,auto,12px,auto) (裁切) 
 
-### 二 CSS文字属性：    
-  
+### 二 CSS属性代码大全：    
+1. 文字属性  
  - color : #999999; /*文字颜色*/  
  - font-family : 宋体,sans-serif; /*文字字体*/  
  - font-size : 9pt; /*文字大小*/  
