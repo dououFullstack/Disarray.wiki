@@ -1,22 +1,22 @@
-##### 字体属性：(font) 
-###### 大小 
+##### 一 字体属性：(font) 
+1.  大小 
  - font-size: x-large;(特大) 
  - xx-small;(极小) 一般中文用不到，只要用数值就可以，单位：PX、PD 
 
-###### 样式 font-style: 
+2. 样式 font-style: 
  - oblique;(偏斜体) 
  - italic;(斜体) 
  - normal;(正常) 
 
-###### 行高 
+2. 行高 
  - line-height: normal;(正常) 单位：PX、PD、EM 
 
-###### 粗细 font-weight: 
+2. 粗细 font-weight: 
  - bold;(粗体) 
  - lighter;(细体) 
  - normal;(正常) 
 
-###### 变体 font-variant: 
+2. 变体 font-variant: 
  - small-caps;(小型大写字母) 
  - normal;(正常) 
 
