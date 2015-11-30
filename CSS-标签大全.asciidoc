@@ -41,14 +41,14 @@
   - 图片background-image: url(); 
   - 重复background-repeat: no-repeat; 
  
-  -  滚动background-attachment: 
+  *  滚动background-attachment: 
    - fixed;(固定) 
    - scroll;(滚动) 
-  - 位置background-position: 
+  * 位置background-position: 
    - left(水平) 
    - top(垂直); 
 
- - 简写方法 background:#000 url(..) repeat fixe辅助图片一律用背景处理d left top;  
+ * 简写方法 background:#000 url(..) repeat fixe辅助图片一律用背景处理d left top;  
 
 1. 区块属性： (Block) 
  - 字间距letter-spacing: normal; 
@@ -130,9 +130,8 @@
      - overflow: visible; hidden; scroll; auto;  
      - clip: rect(12px,auto,12px,auto) (裁切) 
 
-1. css属性代码大全    
-
-- 一 CSS文字属性：  
+### 二 CSS文字属性：    
+  
  - color : #999999; /*文字颜色*/  
  - font-family : 宋体,sans-serif; /*文字字体*/  
  - font-size : 9pt; /*文字大小*/  
