@@ -41,14 +41,14 @@
   - 图片background-image: url(); 
   - 重复background-repeat: no-repeat; 
  
-  *  滚动background-attachment: 
-   - fixed;(固定) 
-   - scroll;(滚动) 
-  * 位置background-position: 
-   - left(水平) 
-   - top(垂直); 
+  -  滚动background-attachment: 
+   * fixed;(固定) 
+   * scroll;(滚动) 
+  - 位置background-position: 
+   * left(水平) 
+   * top(垂直); 
 
- * 简写方法 background:#000 url(..) repeat fixe辅助图片一律用背景处理d left top;  
+ - 简写方法 background:#000 url(..) repeat fixe辅助图片一律用背景处理d left top;  
 
 1. 区块属性： (Block) 
  - 字间距letter-spacing: normal; 
