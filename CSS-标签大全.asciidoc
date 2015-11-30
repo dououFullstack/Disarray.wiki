@@ -111,27 +111,25 @@
  - border-color:#; 
  - 简写方法 border：width style color; 
 
-###### 列表属性： (List-style)  类型list-style-type:    
- - disc;(圆点) 
- - circle;(圆圈) 
- - square;(方块) 
- - decimal;(数字) 
- - lower-roman;(小罗码数字) 
- - upper-roman; 
- - lower-alpha; 
- - upper-alpha; 
-
-###### 位置list-style-position: 
- - outside;(外) 
- - inside; 
-
-###### 图像list-style-image: url(..);   
-
-###### 定位属性： (Position)  
- - Position: absolute; relative; static; 
- - visibility: inherit; visible; hidden; 
- - overflow: visible; hidden; scroll; auto;  
- - clip: rect(12px,auto,12px,auto) (裁切) 
+###### 列表属性： (List-style)  
+ - 类型list-style-type:    
+   - disc;(圆点) 
+   - circle;(圆圈) 
+   - square;(方块) 
+   - decimal;(数字) 
+   - lower-roman;(小罗码数字) 
+   - upper-roman; 
+   - lower-alpha; 
+   - upper-alpha; 
+- 位置list-style-position: 
+   - outside;(外) 
+   - inside; 
+- 图像list-style-image: url(..);   
+- 定位属性： (Position)  
+   - Position: absolute; relative; static; 
+   - visibility: inherit; visible; hidden; 
+   - overflow: visible; hidden; scroll; auto;  
+   - clip: rect(12px,auto,12px,auto) (裁切) 
 
 ##### css属性代码大全    
 
