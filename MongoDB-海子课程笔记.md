@@ -25,3 +25,18 @@
 
 ### MongoDB Perlica Set(复制集)
  * 
+
+### MongoDB Map Reduce
+ * Map 映射,
+ * Reduce 
+ * db.name.mapReduce( mapfunction() { emit( , , )}, reducefunction() {}, {query: {}, out: "haha"} )
+
+### MongoDB Index
+ * db.name.getIndexSpecs() 查看name集合的Index
+ * db.name.createIndex({"key name": 1}) 建立普通的索引
+ * db.name.createIndex({"key name": 1, "key name": 1}) 
+ * db.name.dropIndex({"Indexname}) 删除索引 
+ * db.name.createIndex({"key name": 1, "key name": 1}, {unique: true}) 建立唯一性索引
+ * db.name.createIndex({"key name": 1, "key name": 1}, {expireAfterSeconds: 3600})  建立TTL索引  3600s后自动清除
+ * db.name.createIndex({ user_name: "doudou", "tel": "13412133311", "email": "a@b.com"}, {unique: true, partialFilterExpression:{tel: {$ne: null}}}) 
+ * 地理空间索引
