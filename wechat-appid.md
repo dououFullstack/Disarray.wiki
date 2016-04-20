@@ -23,7 +23,7 @@
  - 账号: luchen011619@163.com
  - 密码: 19820116Nic
  -  AppID(应用ID)wxb48fc49e6e0aad96
- -  AppSecret(应用密钥)
+ -  AppSecret(应用密钥)5b2f433aab4b6df93ff853af2d5b076d
 
 ### 订阅号
 1. web全栈移动开发 [订阅号]
