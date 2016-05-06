@@ -30,3 +30,8 @@
  - 账户名：hello@maodou.io
  - 密码：maodou2014
  - AppID(应用ID)wx991129e5e687e86d
+
+### 微信开放平台
+1. 法法项目微信开放平台
+  - 账号：fafa080417nic@163.com
+  - 密码：19820116Nic
