@@ -25,6 +25,11 @@
  -  AppID(应用ID)wxb48fc49e6e0aad96
  -  AppSecret(应用密钥)5b2f433aab4b6df93ff853af2d5b076d
 
+1. 舜德MBA
+  - 账号: shundemba_fuwu@126.com
+  - 密码: shunde@126
+  - AppID: wx6672cf0d6ec1eb02
+
 ### 订阅号
 1. web全栈移动开发 [订阅号]
  - 账户名：hello@maodou.io
