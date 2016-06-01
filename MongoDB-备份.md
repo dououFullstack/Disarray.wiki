@@ -25,3 +25,5 @@
    - mongoexport -h localhost:27017 -d test -c person -o e:\test\bak
    - 把文件数据导入数据库中的集合
    - mongoimport -h localhost:27017 -d test -c person -o e:\test\bak
+
+1. 本地的/var/lib/mongodb和docker 里的/data/db是一个目录，你在docker里备份好，打个包，放到/data/db里，出来到/var/lib/mongodb里拷走
